@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+runtime/
+*.srt
+*.mp4
+*.mkv
+*.wav
+.DS_Store
+Thumbs.db
+
+# 本机一键安装产物（scripts/install_windows.py 生成）
+/Subtitle Translate.exe
