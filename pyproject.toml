@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-translate"
+version = "1.1.1"
+description = "Windows 桌面版：拖入电影文件，自动分析显卡并推荐本地模型，用 faster-whisper + Ollama 生成中文字幕（英语 / 日语）"
+requires-python = ">=3.11"
+dependencies = [
+    "faster-whisper>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["app", "app.core"]
